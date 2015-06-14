@@ -1,6 +1,7 @@
 Welcome to the minecraft-lesson wiki!
 
-Minecraft and Java Script
+## Minecraft and Java Script
+
 1.[https://github.com/walterhiggins/ScriptCraft/blob/master/docs/YoungPersonsGuideToProgrammingMinecraft.md|]
 2.you have to instal canary mod on a server to use js commands
 3. don’t use so much tnt or you will crash the server (Ethan did that these are some js codes to use, /js up(1).box( blocks.oak ).fwd(3).box( blocks.oak )  /js box0( block, width, height, depth )  /js fwd( numberOfBlocks )
