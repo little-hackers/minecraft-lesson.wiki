@@ -10,5 +10,5 @@ Welcome to the minecraft-lesson wiki!
 4. we used cloud9 on a server that mike made, this is a link to cloud9 https://c9.io/
 5. cloud9 lets us make our own js commands, we can also share js commands with each other
 6. we used cloud9 to make our own js command that makes a skyscraper
-sudo sh ~/Downloads/crouton -u -n little-hackers
+`sudo sh ~/Downloads/crouton -u -n little-hackers`
 
